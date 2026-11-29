@@ -1,18 +1,28 @@
 {
-  "generatedAt": "2026-11-29T00:07:07.246Z",
+  "generatedAt": "2026-11-29T23:23:56.705Z",
   "leagueId": 314,
   "eventId": 12,
   "sampleSize": 50,
   "mostOwnedAmongTop": [
     {
-      "playerId": 334,
-      "count": 44,
-      "percent": 88
+      "playerId": 124,
+      "count": 46,
+      "percent": 92
     },
     {
-      "playerId": 124,
-      "count": 43,
-      "percent": 86
+      "playerId": 334,
+      "count": 42,
+      "percent": 84
+    },
+    {
+      "playerId": 411,
+      "count": 42,
+      "percent": 84
+    },
+    {
+      "playerId": 112,
+      "count": 41,
+      "percent": 82
     },
     {
       "playerId": 166,
@@ -21,61 +31,51 @@
     },
     {
       "playerId": 115,
-      "count": 35,
-      "percent": 70
-    },
-    {
-      "playerId": 112,
-      "count": 32,
-      "percent": 64
-    },
-    {
-      "playerId": 411,
-      "count": 32,
-      "percent": 64
+      "count": 34,
+      "percent": 68
     },
     {
       "playerId": 68,
-      "count": 31,
-      "percent": 62
-    },
-    {
-      "playerId": 346,
-      "count": 29,
-      "percent": 58
+      "count": 34,
+      "percent": 68
     },
     {
       "playerId": 40,
-      "count": 25,
-      "percent": 50
+      "count": 28,
+      "percent": 56
     },
     {
-      "playerId": 504,
-      "count": 23,
-      "percent": 46
-    },
-    {
-      "playerId": 385,
-      "count": 22,
-      "percent": 44
-    },
-    {
-      "playerId": 480,
-      "count": 22,
-      "percent": 44
-    },
-    {
-      "playerId": 379,
-      "count": 17,
-      "percent": 34
+      "playerId": 346,
+      "count": 24,
+      "percent": 48
     },
     {
       "playerId": 366,
+      "count": 21,
+      "percent": 42
+    },
+    {
+      "playerId": 385,
+      "count": 19,
+      "percent": 38
+    },
+    {
+      "playerId": 480,
+      "count": 19,
+      "percent": 38
+    },
+    {
+      "playerId": 504,
+      "count": 18,
+      "percent": 36
+    },
+    {
+      "playerId": 496,
       "count": 15,
       "percent": 30
     },
     {
-      "playerId": 154,
+      "playerId": 79,
       "count": 13,
       "percent": 26
     }
@@ -83,18 +83,23 @@
   "mostCaptained": [
     {
       "playerId": 346,
-      "count": 19,
-      "percent": 38
+      "count": 15,
+      "percent": 30
     },
     {
-      "playerId": 334,
-      "count": 5,
-      "percent": 10
+      "playerId": 166,
+      "count": 7,
+      "percent": 14
     },
     {
       "playerId": 115,
-      "count": 5,
-      "percent": 10
+      "count": 6,
+      "percent": 12
+    },
+    {
+      "playerId": 334,
+      "count": 6,
+      "percent": 12
     },
     {
       "playerId": 379,
@@ -102,32 +107,27 @@
       "percent": 10
     },
     {
-      "playerId": 166,
-      "count": 5,
-      "percent": 10
-    },
-    {
-      "playerId": 480,
+      "playerId": 366,
       "count": 3,
       "percent": 6
     },
     {
-      "playerId": 366,
+      "playerId": 411,
+      "count": 3,
+      "percent": 6
+    },
+    {
+      "playerId": 480,
       "count": 2,
       "percent": 4
     },
     {
-      "playerId": 336,
-      "count": 2,
-      "percent": 4
-    },
-    {
-      "playerId": 124,
+      "playerId": 330,
       "count": 1,
       "percent": 2
     },
     {
-      "playerId": 426,
+      "playerId": 124,
       "count": 1,
       "percent": 2
     }
@@ -135,19 +135,19 @@
   "formationCounts": [
     {
       "formation": "3-4-3",
-      "count": 19
-    },
-    {
-      "formation": "4-3-3",
-      "count": 13
+      "count": 21
     },
     {
       "formation": "4-4-2",
-      "count": 10
+      "count": 11
+    },
+    {
+      "formation": "4-3-3",
+      "count": 11
     },
     {
       "formation": "3-5-2",
-      "count": 5
+      "count": 4
     },
     {
       "formation": "5-3-2",
@@ -157,14 +157,14 @@
   "chipUsage": [
     {
       "chip": "freehit",
-      "count": 8
+      "count": 3
+    },
+    {
+      "chip": "bboost",
+      "count": 1
     },
     {
       "chip": "wildcard",
-      "count": 2
-    },
-    {
-      "chip": "3xc",
       "count": 1
     }
   ]
