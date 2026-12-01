@@ -1,18 +1,13 @@
 {
-  "generatedAt": "2026-11-29T23:23:56.705Z",
+  "generatedAt": "2026-12-01T07:22:07.935Z",
   "leagueId": 314,
   "eventId": 12,
   "sampleSize": 50,
   "mostOwnedAmongTop": [
     {
       "playerId": 124,
-      "count": 46,
-      "percent": 92
-    },
-    {
-      "playerId": 334,
-      "count": 42,
-      "percent": 84
+      "count": 45,
+      "percent": 90
     },
     {
       "playerId": 411,
@@ -20,9 +15,14 @@
       "percent": 84
     },
     {
-      "playerId": 112,
+      "playerId": 334,
       "count": 41,
       "percent": 82
+    },
+    {
+      "playerId": 112,
+      "count": 40,
+      "percent": 80
     },
     {
       "playerId": 166,
@@ -31,8 +31,8 @@
     },
     {
       "playerId": 115,
-      "count": 34,
-      "percent": 68
+      "count": 35,
+      "percent": 70
     },
     {
       "playerId": 68,
@@ -45,24 +45,19 @@
       "percent": 56
     },
     {
-      "playerId": 346,
-      "count": 24,
-      "percent": 48
+      "playerId": 366,
+      "count": 22,
+      "percent": 44
     },
     {
-      "playerId": 366,
-      "count": 21,
-      "percent": 42
+      "playerId": 346,
+      "count": 22,
+      "percent": 44
     },
     {
       "playerId": 385,
-      "count": 19,
-      "percent": 38
-    },
-    {
-      "playerId": 480,
-      "count": 19,
-      "percent": 38
+      "count": 18,
+      "percent": 36
     },
     {
       "playerId": 504,
@@ -70,29 +65,34 @@
       "percent": 36
     },
     {
-      "playerId": 496,
+      "playerId": 480,
+      "count": 18,
+      "percent": 36
+    },
+    {
+      "playerId": 4,
       "count": 15,
       "percent": 30
     },
     {
-      "playerId": 79,
-      "count": 13,
-      "percent": 26
+      "playerId": 496,
+      "count": 14,
+      "percent": 28
     }
   ],
   "mostCaptained": [
     {
       "playerId": 346,
-      "count": 15,
-      "percent": 30
-    },
-    {
-      "playerId": 166,
-      "count": 7,
-      "percent": 14
+      "count": 14,
+      "percent": 28
     },
     {
       "playerId": 115,
+      "count": 6,
+      "percent": 12
+    },
+    {
+      "playerId": 379,
       "count": 6,
       "percent": 12
     },
@@ -102,9 +102,9 @@
       "percent": 12
     },
     {
-      "playerId": 379,
-      "count": 5,
-      "percent": 10
+      "playerId": 166,
+      "count": 6,
+      "percent": 12
     },
     {
       "playerId": 366,
@@ -138,16 +138,16 @@
       "count": 21
     },
     {
-      "formation": "4-4-2",
-      "count": 11
-    },
-    {
       "formation": "4-3-3",
       "count": 11
     },
     {
+      "formation": "4-4-2",
+      "count": 10
+    },
+    {
       "formation": "3-5-2",
-      "count": 4
+      "count": 5
     },
     {
       "formation": "5-3-2",
@@ -161,10 +161,6 @@
     },
     {
       "chip": "bboost",
-      "count": 1
-    },
-    {
-      "chip": "wildcard",
       "count": 1
     }
   ]
