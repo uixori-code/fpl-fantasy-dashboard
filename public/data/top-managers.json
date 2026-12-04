@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:43:20.069Z",
+  "generatedAt": "2026-12-04T06:26:22.325Z",
   "leagueId": 314,
   "eventId": 13,
   "sampleSize": 50,
@@ -11,8 +11,13 @@
     },
     {
       "playerId": 112,
-      "count": 39,
-      "percent": 78
+      "count": 40,
+      "percent": 80
+    },
+    {
+      "playerId": 366,
+      "count": 36,
+      "percent": 72
     },
     {
       "playerId": 40,
@@ -20,22 +25,27 @@
       "percent": 72
     },
     {
-      "playerId": 366,
-      "count": 35,
-      "percent": 70
-    },
-    {
       "playerId": 166,
-      "count": 33,
-      "percent": 66
+      "count": 34,
+      "percent": 68
     },
     {
       "playerId": 68,
-      "count": 30,
-      "percent": 60
+      "count": 29,
+      "percent": 58
     },
     {
       "playerId": 115,
+      "count": 22,
+      "percent": 44
+    },
+    {
+      "playerId": 496,
+      "count": 21,
+      "percent": 42
+    },
+    {
+      "playerId": 480,
       "count": 21,
       "percent": 42
     },
@@ -45,14 +55,14 @@
       "percent": 40
     },
     {
-      "playerId": 480,
-      "count": 20,
-      "percent": 40
+      "playerId": 566,
+      "count": 17,
+      "percent": 34
     },
     {
-      "playerId": 496,
-      "count": 19,
-      "percent": 38
+      "playerId": 453,
+      "count": 17,
+      "percent": 34
     },
     {
       "playerId": 4,
@@ -60,22 +70,12 @@
       "percent": 34
     },
     {
-      "playerId": 379,
-      "count": 17,
-      "percent": 34
-    },
-    {
-      "playerId": 566,
-      "count": 16,
-      "percent": 32
-    },
-    {
-      "playerId": 453,
-      "count": 16,
-      "percent": 32
-    },
-    {
       "playerId": 362,
+      "count": 16,
+      "percent": 32
+    },
+    {
+      "playerId": 379,
       "count": 16,
       "percent": 32
     }
@@ -83,8 +83,8 @@
   "mostCaptained": [
     {
       "playerId": 411,
-      "count": 34,
-      "percent": 68
+      "count": 35,
+      "percent": 70
     },
     {
       "playerId": 366,
@@ -102,17 +102,12 @@
       "percent": 2
     },
     {
-      "playerId": 480,
-      "count": 1,
-      "percent": 2
-    },
-    {
       "playerId": 453,
       "count": 1,
       "percent": 2
     },
     {
-      "playerId": 154,
+      "playerId": 480,
       "count": 1,
       "percent": 2
     }
