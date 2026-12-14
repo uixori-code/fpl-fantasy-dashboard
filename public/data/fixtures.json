@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:44:19.048Z",
+  "generatedAt": "2026-12-14T06:48:55.585Z",
   "fixtures": [
     {
       "id": 1,
@@ -1775,7 +1775,7 @@
       "kickoffTime": "2026-12-13T16:30:00Z",
       "finished": false,
       "teamHScore": 0,
-      "teamAScore": 0
+      "teamAScore": 6
     },
     {
       "id": 144,
@@ -1786,8 +1786,8 @@
       "teamADifficulty": 2,
       "kickoffTime": "2026-12-13T19:00:00Z",
       "finished": false,
-      "teamHScore": null,
-      "teamAScore": null
+      "teamHScore": 2,
+      "teamAScore": 1
     },
     {
       "id": 146,
