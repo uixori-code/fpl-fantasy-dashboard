@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:53:45.990Z",
+  "generatedAt": "2026-12-15T22:16:25.817Z",
   "fixtures": [
     {
       "id": 1,
@@ -1689,7 +1689,7 @@
       "teamHDifficulty": 3,
       "teamADifficulty": 2,
       "kickoffTime": "2026-12-12T15:00:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 0,
       "teamAScore": 2
     },
@@ -1701,7 +1701,7 @@
       "teamHDifficulty": 3,
       "teamADifficulty": 2,
       "kickoffTime": "2026-12-12T15:00:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 0,
       "teamAScore": 3
     },
@@ -1713,7 +1713,7 @@
       "teamHDifficulty": 3,
       "teamADifficulty": 4,
       "kickoffTime": "2026-12-12T15:00:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 0,
       "teamAScore": 0
     },
@@ -1725,7 +1725,7 @@
       "teamHDifficulty": 3,
       "teamADifficulty": 5,
       "kickoffTime": "2026-12-12T17:30:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 3,
       "teamAScore": 3
     },
@@ -1737,7 +1737,7 @@
       "teamHDifficulty": 3,
       "teamADifficulty": 5,
       "kickoffTime": "2026-12-13T14:00:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 4,
       "teamAScore": 1
     },
@@ -1749,7 +1749,7 @@
       "teamHDifficulty": 3,
       "teamADifficulty": 4,
       "kickoffTime": "2026-12-13T14:00:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 2,
       "teamAScore": 1
     },
@@ -1761,7 +1761,7 @@
       "teamHDifficulty": 2,
       "teamADifficulty": 3,
       "kickoffTime": "2026-12-13T14:00:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 2,
       "teamAScore": 2
     },
@@ -1773,7 +1773,7 @@
       "teamHDifficulty": 3,
       "teamADifficulty": 2,
       "kickoffTime": "2026-12-13T16:30:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 0,
       "teamAScore": 6
     },
@@ -1785,7 +1785,7 @@
       "teamHDifficulty": 2,
       "teamADifficulty": 2,
       "kickoffTime": "2026-12-13T19:00:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 2,
       "teamAScore": 1
     },
@@ -1797,7 +1797,7 @@
       "teamHDifficulty": 3,
       "teamADifficulty": 3,
       "kickoffTime": "2026-12-14T20:00:00Z",
-      "finished": false,
+      "finished": true,
       "teamHScore": 2,
       "teamAScore": 0
     },
