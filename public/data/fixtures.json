@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:13:41.768Z",
+  "generatedAt": "2026-12-19T19:23:02.021Z",
   "fixtures": [
     {
       "id": 1,
@@ -1822,8 +1822,8 @@
       "teamADifficulty": 3,
       "kickoffTime": "2026-12-19T15:00:00Z",
       "finished": false,
-      "teamHScore": 0,
-      "teamAScore": 0
+      "teamHScore": 1,
+      "teamAScore": 1
     },
     {
       "id": 156,
@@ -1834,7 +1834,7 @@
       "teamADifficulty": 4,
       "kickoffTime": "2026-12-19T15:00:00Z",
       "finished": false,
-      "teamHScore": 0,
+      "teamHScore": 3,
       "teamAScore": 0
     },
     {
@@ -1846,8 +1846,8 @@
       "teamADifficulty": 5,
       "kickoffTime": "2026-12-19T15:00:00Z",
       "finished": false,
-      "teamHScore": 0,
-      "teamAScore": 0
+      "teamHScore": 2,
+      "teamAScore": 1
     },
     {
       "id": 157,
@@ -1858,8 +1858,8 @@
       "teamADifficulty": 4,
       "kickoffTime": "2026-12-19T17:30:00Z",
       "finished": false,
-      "teamHScore": null,
-      "teamAScore": null
+      "teamHScore": 2,
+      "teamAScore": 1
     },
     {
       "id": 154,
