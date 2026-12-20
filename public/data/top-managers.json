@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T09:41:52.967Z",
+  "generatedAt": "2026-12-20T07:13:23.367Z",
   "leagueId": 314,
-  "eventId": 15,
+  "eventId": 16,
   "sampleSize": 50,
   "mostOwnedAmongTop": [
     {
@@ -10,39 +10,44 @@
       "percent": 100
     },
     {
+      "playerId": 334,
+      "count": 47,
+      "percent": 94
+    },
+    {
       "playerId": 124,
       "count": 44,
       "percent": 88
     },
     {
-      "playerId": 166,
+      "playerId": 346,
+      "count": 43,
+      "percent": 86
+    },
+    {
+      "playerId": 366,
       "count": 39,
       "percent": 78
     },
     {
-      "playerId": 366,
+      "playerId": 566,
+      "count": 37,
+      "percent": 74
+    },
+    {
+      "playerId": 68,
       "count": 37,
       "percent": 74
     },
     {
       "playerId": 115,
-      "count": 33,
-      "percent": 66
-    },
-    {
-      "playerId": 334,
       "count": 32,
       "percent": 64
     },
     {
-      "playerId": 346,
-      "count": 24,
-      "percent": 48
-    },
-    {
       "playerId": 40,
-      "count": 24,
-      "percent": 48
+      "count": 25,
+      "percent": 50
     },
     {
       "playerId": 504,
@@ -60,72 +65,67 @@
       "percent": 40
     },
     {
-      "playerId": 362,
-      "count": 19,
-      "percent": 38
-    },
-    {
-      "playerId": 53,
-      "count": 18,
-      "percent": 36
-    },
-    {
-      "playerId": 1,
+      "playerId": 60,
       "count": 16,
       "percent": 32
     },
     {
-      "playerId": 453,
+      "playerId": 4,
       "count": 15,
       "percent": 30
+    },
+    {
+      "playerId": 385,
+      "count": 14,
+      "percent": 28
     }
   ],
   "mostCaptained": [
     {
       "playerId": 411,
-      "count": 43,
-      "percent": 86
-    },
-    {
-      "playerId": 426,
-      "count": 3,
-      "percent": 6
-    },
-    {
-      "playerId": 166,
-      "count": 2,
-      "percent": 4
-    },
-    {
-      "playerId": 453,
-      "count": 1,
-      "percent": 2
-    },
-    {
-      "playerId": 124,
-      "count": 1,
-      "percent": 2
+      "count": 50,
+      "percent": 100
     }
   ],
   "formationCounts": [
     {
+      "formation": "4-4-2",
+      "count": 18
+    },
+    {
       "formation": "3-4-3",
-      "count": 23
+      "count": 14
     },
     {
       "formation": "3-5-2",
-      "count": 23
-    },
-    {
-      "formation": "4-4-2",
-      "count": 2
+      "count": 8
     },
     {
       "formation": "4-3-3",
+      "count": 6
+    },
+    {
+      "formation": "5-4-1",
       "count": 2
+    },
+    {
+      "formation": "5-3-2",
+      "count": 1
+    },
+    {
+      "formation": "4-5-1",
+      "count": 1
     }
   ],
   "chipUsage": [
+    {
+      "chip": "3xc",
+      "count": 6
+    },
+    {
+      "chip": "bboost",
+      "count": 1
+    },
     {
       "chip": "freehit",
       "count": 1
