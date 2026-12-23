@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:31:05.302Z",
+  "generatedAt": "2026-12-23T04:46:31.096Z",
   "leagueId": 314,
   "eventId": 16,
   "sampleSize": 50,
@@ -11,8 +11,8 @@
     },
     {
       "playerId": 334,
-      "count": 46,
-      "percent": 92
+      "count": 45,
+      "percent": 90
     },
     {
       "playerId": 124,
@@ -30,29 +30,29 @@
       "percent": 80
     },
     {
-      "playerId": 566,
-      "count": 32,
-      "percent": 64
-    },
-    {
       "playerId": 366,
       "count": 32,
       "percent": 64
     },
     {
-      "playerId": 68,
+      "playerId": 566,
       "count": 31,
       "percent": 62
     },
     {
+      "playerId": 68,
+      "count": 30,
+      "percent": 60
+    },
+    {
       "playerId": 109,
-      "count": 25,
-      "percent": 50
+      "count": 26,
+      "percent": 52
     },
     {
       "playerId": 40,
-      "count": 25,
-      "percent": 50
+      "count": 26,
+      "percent": 52
     },
     {
       "playerId": 504,
@@ -66,18 +66,18 @@
     },
     {
       "playerId": 480,
-      "count": 16,
-      "percent": 32
+      "count": 14,
+      "percent": 28
+    },
+    {
+      "playerId": 166,
+      "count": 14,
+      "percent": 28
     },
     {
       "playerId": 4,
       "count": 13,
       "percent": 26
-    },
-    {
-      "playerId": 385,
-      "count": 12,
-      "percent": 24
     }
   ],
   "mostCaptained": [
@@ -94,24 +94,24 @@
   ],
   "formationCounts": [
     {
+      "formation": "3-4-3",
+      "count": 12
+    },
+    {
       "formation": "4-4-2",
-      "count": 13
+      "count": 11
     },
     {
       "formation": "4-3-3",
       "count": 11
     },
     {
-      "formation": "3-4-3",
+      "formation": "3-5-2",
       "count": 10
     },
     {
-      "formation": "3-5-2",
-      "count": 9
-    },
-    {
       "formation": "5-3-2",
-      "count": 4
+      "count": 3
     },
     {
       "formation": "4-5-1",
