@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:38:40.647Z",
+  "generatedAt": "2026-12-29T10:08:26.129Z",
   "currentEventId": 17,
   "topScorers": [
     {
@@ -66,125 +66,125 @@
   "mostTransferredIn": [
     {
       "playerId": 165,
-      "value": 725792
+      "value": 769075
     },
     {
       "playerId": 453,
-      "value": 251122
+      "value": 284934
     },
     {
       "playerId": 53,
-      "value": 242410
+      "value": 264405
     },
     {
       "playerId": 166,
-      "value": 224224
+      "value": 243593
     },
     {
       "playerId": 346,
-      "value": 157139
+      "value": 181033
     },
     {
       "playerId": 15,
-      "value": 115269
+      "value": 135273
     },
     {
       "playerId": 40,
-      "value": 107797
-    },
-    {
-      "playerId": 115,
-      "value": 91970
+      "value": 128086
     },
     {
       "playerId": 26,
-      "value": 88083
+      "value": 103738
+    },
+    {
+      "playerId": 115,
+      "value": 101879
     },
     {
       "playerId": 426,
-      "value": 80630
-    },
-    {
-      "playerId": 449,
-      "value": 73366
+      "value": 97221
     },
     {
       "playerId": 87,
-      "value": 71602
+      "value": 86773
     },
     {
-      "playerId": 127,
-      "value": 70167
+      "playerId": 449,
+      "value": 86288
     },
     {
       "playerId": 429,
-      "value": 66615
+      "value": 83772
     },
     {
-      "playerId": 504,
-      "value": 66097
+      "playerId": 106,
+      "value": 78823
+    },
+    {
+      "playerId": 127,
+      "value": 78636
     }
   ],
   "mostTransferredOut": [
     {
       "playerId": 79,
-      "value": 446632
+      "value": 488163
     },
     {
       "playerId": 379,
-      "value": 282198
+      "value": 308085
     },
     {
       "playerId": 68,
-      "value": 245866
+      "value": 278403
     },
     {
       "playerId": 366,
-      "value": 199520
+      "value": 232655
     },
     {
       "playerId": 8,
-      "value": 184756
+      "value": 213287
     },
     {
       "playerId": 249,
-      "value": 154224
+      "value": 172156
     },
     {
       "playerId": 346,
-      "value": 140555
+      "value": 151488
     },
     {
       "playerId": 480,
-      "value": 127709
+      "value": 147194
     },
     {
       "playerId": 166,
-      "value": 107369
+      "value": 121983
     },
     {
       "playerId": 31,
-      "value": 94022
+      "value": 107270
     },
     {
       "playerId": 236,
-      "value": 79147
+      "value": 89989
     },
     {
       "playerId": 399,
-      "value": 79032
+      "value": 86211
     },
     {
       "playerId": 124,
-      "value": 63013
+      "value": 73452
     },
     {
       "playerId": 52,
-      "value": 54608
+      "value": 63328
     },
     {
-      "playerId": 223,
-      "value": 53755
+      "playerId": 40,
+      "value": 58993
     }
   ],
   "priceRisers": [
@@ -294,85 +294,85 @@
   "predictedRisers": [
     {
       "playerId": 165,
-      "value": 693448
+      "value": 728431
     },
     {
       "playerId": 453,
-      "value": 231115
+      "value": 262269
     },
     {
       "playerId": 53,
-      "value": 228675
+      "value": 247161
     },
     {
       "playerId": 166,
-      "value": 116855
+      "value": 121610
     },
     {
       "playerId": 15,
-      "value": 84784
+      "value": 100459
     },
     {
       "playerId": 115,
-      "value": 80980
-    },
-    {
-      "playerId": 26,
-      "value": 66352
+      "value": 88072
     },
     {
       "playerId": 429,
-      "value": 65453
+      "value": 82344
     },
     {
-      "playerId": 87,
-      "value": 65381
+      "playerId": 26,
+      "value": 79943
     },
     {
       "playerId": 426,
-      "value": 64679
+      "value": 79637
+    },
+    {
+      "playerId": 87,
+      "value": 79228
     }
   ],
   "predictedFallers": [
     {
       "playerId": 79,
-      "value": -427298
+      "value": -464929
     },
     {
       "playerId": 379,
-      "value": -274133
+      "value": -299022
     },
     {
       "playerId": 68,
-      "value": -225244
+      "value": -254695
     },
     {
       "playerId": 8,
-      "value": -170913
+      "value": -197738
     },
     {
       "playerId": 366,
-      "value": -153994
+      "value": -183211
     },
     {
       "playerId": 249,
-      "value": -138937
+      "value": -155233
     },
     {
       "playerId": 480,
-      "value": -118122
+      "value": -136602
     },
     {
       "playerId": 31,
-      "value": -82430
+      "value": -93901
     },
     {
       "playerId": 236,
-      "value": -76520
+      "value": -87103
     },
     {
       "playerId": 399,
-      "value": -74713
+      "value": -81387
     }
   ],
   "ownershipLeaders": [
@@ -386,35 +386,35 @@
     },
     {
       "playerId": 124,
-      "value": 49.3
+      "value": 49.1
     },
     {
       "playerId": 40,
-      "value": 43.5
+      "value": 43.7
     },
     {
       "playerId": 1,
-      "value": 42.6
-    },
-    {
-      "playerId": 366,
-      "value": 35.2
-    },
-    {
-      "playerId": 8,
-      "value": 35.1
+      "value": 42.5
     },
     {
       "playerId": 165,
-      "value": 34.6
+      "value": 34.9
+    },
+    {
+      "playerId": 8,
+      "value": 34.8
+    },
+    {
+      "playerId": 366,
+      "value": 34.7
     },
     {
       "playerId": 4,
-      "value": 31.2
+      "value": 31.1
     },
     {
       "playerId": 346,
-      "value": 30.5
+      "value": 30.6
     },
     {
       "playerId": 166,
@@ -422,19 +422,19 @@
     },
     {
       "playerId": 109,
-      "value": 29.1
-    },
-    {
-      "playerId": 68,
       "value": 29
     },
     {
+      "playerId": 68,
+      "value": 28.7
+    },
+    {
       "playerId": 453,
-      "value": 27.9
+      "value": 28.3
     },
     {
       "playerId": 426,
-      "value": 22.2
+      "value": 22.5
     }
   ],
   "formLeaders": [
@@ -626,7 +626,7 @@
   "templateTeam": [
     {
       "playerId": 1,
-      "value": 42.6
+      "value": 42.5
     },
     {
       "playerId": 115,
@@ -634,39 +634,39 @@
     },
     {
       "playerId": 8,
-      "value": 35.1
+      "value": 34.8
     },
     {
       "playerId": 4,
-      "value": 31.2
+      "value": 31.1
     },
     {
       "playerId": 124,
-      "value": 49.3
+      "value": 49.1
     },
     {
       "playerId": 40,
-      "value": 43.5
+      "value": 43.7
     },
     {
       "playerId": 411,
       "value": 79.2
     },
     {
-      "playerId": 366,
-      "value": 35.2
+      "playerId": 165,
+      "value": 34.9
     },
     {
-      "playerId": 165,
-      "value": 34.6
+      "playerId": 366,
+      "value": 34.7
     },
     {
       "playerId": 346,
-      "value": 30.5
+      "value": 30.6
     },
     {
       "playerId": 68,
-      "value": 29
+      "value": 28.7
     }
   ],
   "fixtureRuns": [
