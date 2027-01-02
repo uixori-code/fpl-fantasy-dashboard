@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:53:25.377Z",
+  "generatedAt": "2027-01-02T19:43:50.143Z",
   "fixtures": [
     {
       "id": 1,
@@ -2194,8 +2194,8 @@
       "teamADifficulty": 5,
       "kickoffTime": "2027-01-02T15:00:00Z",
       "finished": false,
-      "teamHScore": null,
-      "teamAScore": null
+      "teamHScore": 2,
+      "teamAScore": 0
     },
     {
       "id": 183,
@@ -2206,8 +2206,8 @@
       "teamADifficulty": 4,
       "kickoffTime": "2027-01-02T15:00:00Z",
       "finished": false,
-      "teamHScore": null,
-      "teamAScore": null
+      "teamHScore": 4,
+      "teamAScore": 4
     },
     {
       "id": 187,
@@ -2218,8 +2218,8 @@
       "teamADifficulty": 4,
       "kickoffTime": "2027-01-02T15:00:00Z",
       "finished": false,
-      "teamHScore": null,
-      "teamAScore": null
+      "teamHScore": 2,
+      "teamAScore": 1
     },
     {
       "id": 189,
@@ -2230,8 +2230,8 @@
       "teamADifficulty": 3,
       "kickoffTime": "2027-01-02T15:00:00Z",
       "finished": false,
-      "teamHScore": null,
-      "teamAScore": null
+      "teamHScore": 1,
+      "teamAScore": 0
     },
     {
       "id": 190,
@@ -2242,8 +2242,8 @@
       "teamADifficulty": 3,
       "kickoffTime": "2027-01-02T15:00:00Z",
       "finished": false,
-      "teamHScore": null,
-      "teamAScore": null
+      "teamHScore": 0,
+      "teamAScore": 1
     },
     {
       "id": 182,
@@ -2254,8 +2254,8 @@
       "teamADifficulty": 3,
       "kickoffTime": "2027-01-02T17:30:00Z",
       "finished": false,
-      "teamHScore": null,
-      "teamAScore": null
+      "teamHScore": 1,
+      "teamAScore": 1
     },
     {
       "id": 185,
